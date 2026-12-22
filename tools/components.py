@@ -61,7 +61,7 @@ def head(title, description, path="", prefix=""):
             ),
             "feature_scripts": "\n".join(
                 (
-                    f'<script src="{prefix}js/{feature}.js" defer></script>'
+                    f'<script src="{prefix}js/{feature}.js?v=4" defer></script>'
                     for feature in [
                         "core",
                         "theme",
@@ -70,6 +70,7 @@ def head(title, description, path="", prefix=""):
                         "architecture",
                         "contact",
                         "animations",
+                        "signature",
                     ]
                 )
             ),
