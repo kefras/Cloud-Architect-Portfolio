@@ -4,12 +4,12 @@
 (() => {
   const portfolio = window.Portfolio;
 
-  portfolio.initThemeToggle();
   portfolio.initNavigation();
   portfolio.initProjectFilters();
   portfolio.initArchitecture();
   portfolio.initContactForm();
   portfolio.initAnimations();
+  portfolio.initSignature?.();
 
   // Resume actions are shared with every page but activate only when present.
   portfolio.select('#printResume')?.addEventListener('click', () => window.print());
